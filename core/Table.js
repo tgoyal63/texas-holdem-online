@@ -2,6 +2,7 @@ const Hand = require('pokersolver').Hand;
 const Seat = require('./Seat');
 const Deck = require('./Deck');
 const SidePot = require('./SidePot');
+const lodash = require('lodash');
 
 /**
  * Table Class
